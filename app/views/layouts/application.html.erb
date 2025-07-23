@@ -1,0 +1,12 @@
+<!-- app/views/layouts/application.html.erb -->
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>MyApp</title>
+    <%= stylesheet_link_tag "main" %>
+  </head>
+  <body>
+    <%= yield %>
+    <%= javascript_include_tag "main" %>
+  </body>
+</html>
